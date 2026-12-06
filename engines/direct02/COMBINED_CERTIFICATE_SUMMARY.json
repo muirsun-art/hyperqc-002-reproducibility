@@ -1,0 +1,27 @@
+{
+  "task": "HYPERQC-002-DIRECT-02",
+  "scope": "a=1; b=c=s; 1/2<=s<=3; M_c-M_b=Q(s,0)",
+  "result": "COMPUTER_ASSISTED_CERTIFICATE_Q_GREATER_THAN_0.0003174",
+  "n_cells": 26,
+  "certified_domain": [
+    "1/2",
+    "3"
+  ],
+  "lower_bound_exact": "317402718967873758226859/1000000000000000000000000000",
+  "simplified_conservative_lower_bound": "0.0003174",
+  "global_monotonicity_of_Q": "NOT_PROVED",
+  "signed_joint_coupling_tube": "analytic_corollary_existence_only",
+  "independent_external_audit": "PENDING",
+  "files": {
+    "taylor_model.py": "57c8a11cfec625e416bbebe86a43d35a26b23ef0b60c0da0677c07fd2823f249",
+    "VERIFY_refined.py": "374dfd97f06dc9a1aaa48501d54f0583720e5b4a2198d08c430100bd39122892",
+    "verify_taylor_cover.py": "d7a7186521833bcc8f512c69e7922cb853675cfce64e6a1761483ad71407a39c",
+    "ROOT_POLYNOMIAL_CANDIDATES.json": "1f9be5bb00d0e5456b9f950272fa72445ad11f7f1ab7c3d12412faa92cb8feff",
+    "FULL_DIAGONAL_Q_26_CELL_CERTIFICATE.csv": "94865a2de514dca87cd8d68ddbd8a0b17b2b7408f98ef11351812fcc93bf8b7d",
+    "CONTINUOUS_DIAGONAL_PROOF_00_05.csv": "92ea28c424048709a0cd344282ffe621a7f0e66f029bde7aafa5718c7798acd9",
+    "CONTINUOUS_DIAGONAL_PROOF_05_10.csv": "a92cf14d667ab2690aca8ebf9702ee2de5e220a5e7002fe6b7d5a999779709be",
+    "CONTINUOUS_DIAGONAL_PROOF_10_15.csv": "0ead760283887dedf9c2f13c358834e0d51d2998a2769005f7b5560393dddbdb",
+    "CONTINUOUS_DIAGONAL_PROOF_15_20.csv": "080a96fec3a28b616dbb92ec21b2d9526ca5a7cf9d6d2a73e1e2a6594da16122",
+    "CONTINUOUS_DIAGONAL_PROOF_20_26.csv": "4e275102df6f53e4e7276d286d3ff35d112f4ad70fe552288d7fa4e2f8128103"
+  }
+}

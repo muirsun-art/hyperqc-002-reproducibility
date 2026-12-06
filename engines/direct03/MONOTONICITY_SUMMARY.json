@@ -1,0 +1,22 @@
+{
+  "verdict": "PASS",
+  "model": "BSS 2006 Fig1(c) Kirchhoff/BK boson same-edge contact",
+  "target": "Q_prime(s,0) negative for every s in [1/2,3]",
+  "interval_count": 27,
+  "coverage": [
+    "1/2",
+    "3"
+  ],
+  "Qprime_upper_num": "-304132416909914784626827",
+  "Qprime_lower_num": "-84639444003789664810315887",
+  "denominator": "1000000000000000000000000000",
+  "claimed_strict_upper": "-3/10000",
+  "base_direct02_input_hashes": {
+    "FULL_DIAGONAL_Q_26_CELL_CERTIFICATE.csv": "94865a2de514dca87cd8d68ddbd8a0b17b2b7408f98ef11351812fcc93bf8b7d",
+    "ROOT_POLYNOMIAL_CANDIDATES.json": "1f9be5bb00d0e5456b9f950272fa72445ad11f7f1ab7c3d12412faa92cb8feff",
+    "taylor_model.py": "57c8a11cfec625e416bbebe86a43d35a26b23ef0b60c0da0677c07fd2823f249",
+    "VERIFY_refined.py": "374dfd97f06dc9a1aaa48501d54f0583720e5b4a2198d08c430100bd39122892",
+    "verify_taylor_cover.py": "d7a7186521833bcc8f512c69e7922cb853675cfce64e6a1761483ad71407a39c"
+  },
+  "csv_sha256": "f27af60d3ad69619a01126a8f9c12523cc646ffdf908e8b131cd81e61f869e0f"
+}

@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "claim": "lambda2(s)>2 lambda1(s) for all s in closed [1/2,3]",
+  "proof": "16 vertex rational inertia at 4 anchors + exact minmax cone distortion + overlapping exact open intervals",
+  "anchors": [
+    {
+      "anchor": "S",
+      "s": "1/2",
+      "u": "3/10",
+      "v": "72/125",
+      "r": "27/20",
+      "inertias": [
+        2,
+        2
+      ],
+      "gap_margin_exact": "1863/500000",
+      "covered_s_interval": [
+        "10/27",
+        "27/40"
+      ]
+    },
+    {
+      "anchor": "E",
+      "s": "1",
+      "u": "49/250",
+      "v": "83/200",
+      "r": "149/100",
+      "inertias": [
+        2,
+        2
+      ],
+      "gap_margin_exact": "1031423/625000000",
+      "covered_s_interval": [
+        "100/149",
+        "149/100"
+      ]
+    },
+    {
+      "anchor": "H",
+      "s": "2",
+      "u": "23/200",
+      "v": "49/200",
+      "r": "37/25",
+      "inertias": [
+        2,
+        2
+      ],
+      "gap_margin_exact": "52223/25000000",
+      "covered_s_interval": [
+        "50/37",
+        "74/25"
+      ]
+    },
+    {
+      "anchor": "J",
+      "s": "3",
+      "u": "41/500",
+      "v": "173/1000",
+      "r": "37/25",
+      "inertias": [
+        2,
+        2
+      ],
+      "gap_margin_exact": "295313/625000000",
+      "covered_s_interval": [
+        "75/37",
+        "111/25"
+      ]
+    }
+  ],
+  "cover_exceeds_3": "111/25"
+}
