@@ -53,6 +53,16 @@ not a global/all-couplings claim.
 These computational certificates and AI-assisted internal reviews
 are **not** human peer review or a Lean/Coq machine-checked proof.
 
+## Supplemental 104-count inertia check
+
+A historical independent **full 16-vertex** Dirichlet-to-Neumann audit (26 centers × 2 graphs × 2 frequency endpoints) is now reproducible from the public sources:
+
+```sh
+python -B verification/inertia_104_fullgraph.py
+```
+
+See [verification/README.md](verification/README.md) for exact input hashes, historical provenance, matching replay log, the non-optimized Python requirement, and mathematical limitations. This is **one extra auxiliary program and its replay record**, separate from the frozen original set of **24 programs and 19 certificate-data files**. The original manifests and SHA-256 values were not changed. Inertia counts at 26 centers do **not** replace the continuous proof certificates.
+
 ## Reproduction
 
 For the full procedure, trusted-code assumptions, prerequisites and
