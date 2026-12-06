@@ -1,35 +1,99 @@
 # HyperQC-002 — Reproducibility materials
 
-**Status: private staging, not publicly released.** This repository contains research code and machine-readable interval-arithmetic certificates for a model-specific quantum-graph/two-boson contact-interaction study.
+**Status: license notices prepared in private GitHub repository; public visibility not yet enabled.**
 
-## Contents
+This repository contains 24 original proof/reproduction source files and 19
+machine-readable interval-arithmetic certificate files supporting a
+model-specific quantum-graph/two-boson contact-interaction result.
 
-- `engines/direct02/`: first interval certificate engine for the continuous diagonal contact-slope bound (26 closed cells).
-- `engines/direct03/`: certified derivative and monotonicity calculations (27 closed cells).
-- `engines/second16/`: independently constructed 16-vertex graph representation and second interval-certificate route (30 final closed cells).
+## File organization
 
-**Expected research payload:** 24 source-code files and 19 certificate-data files, carried over byte-for-byte from the privately frozen RC2 evidence archive. Supporting source/data manifests and documentation appear under `docs/`.
+- `engines/direct02/`: original interval-bound engine and certificates for
+  the continuous diagonal contact-slope inequality (26 closed cells).
+- `engines/direct03/`: derivative/monotonicity engine and certificates
+  (27 closed cells).
+- `engines/second16/`: independent 16-vertex graph representation and
+  second interval certificate route (30 closed cells).
+- `docs/`: reproduction instructions, provenance, and frozen RC2
+  SHA-256 file manifests.
 
-The files are published to this **private repository only** for internal staging and provenance review. The project founder has authorized eventual public distribution of this specific 43-file research payload, but the copyright and third-party reuse clearance has **not** been completed for all items. **No MIT or CC0 license is currently effective**; proposals inside `docs/` do not grant a license. Do not redistribute or claim a public deposit/DOI until the legal review and actual publication are completed.
+**Provenance:** The author confirms that all 43 research files were generated
+specifically for this independent project over 5–6 December 2026 with
+extensive AI implementation, certificate generation, derivation drafting,
+verification and manuscript assistance. No work was knowingly copied
+from a former institution or third-party codebase. This provenance
+attestation does not substitute for an independent license audit.
 
-## Scope and scientific claims
+## Licensing
 
-The candidate mathematical result is specialized to the Band–Shapira–Smilansky (BSS) isospectral metric quantum trees with Bolte–Kerner same-edge two-boson contact interactions. Certified inequalities on `s ∈ [1/2, 3]` are reported as `Q(s,0) > 0.0003174` and `∂_s Q(s,0) < -0.0003`. An analytic-perturbative argument implies a *local*, uniform weak-contact difference in the full multiplicity-counted two-boson spectra. No arbitrary-coupling or global uniqueness claim is made.
+- **Original code (24 files; `.py` and `.sh` under `engines/`): MIT License**
+  — see [LICENSE](LICENSE).
+- **Original certificates (19 files; `.csv` and `.json` under `engines/`):
+  CC0 1.0 Universal dedication** — see
+  [LICENSE-DATA-CC0.md](LICENSE-DATA-CC0.md).
+- Repository-authored documentation: MIT. External Python libraries remain
+  the property of their licensors and are **not bundled**.
+- Exact file and legal coverage: [LICENSES.md](LICENSES.md).
 
-The project's independent recomputations and AI-assisted internal reviews are **not human peer review** or a machine-checked formal proof. See the working manuscript for precise hypotheses, trusted-code limits, and completeness criteria.
+The repository is still private. No public release or Zenodo DOI is
+claimed until visibility is changed and verified.
 
-## Authorship and contact
+## Precise scientific scope
 
-Zhaolong Sun · Independent Researcher · [ORCID 0009-0009-3996-1953](https://orcid.org/0009-0009-3996-1953) · muirsunzl@gmail.com.
+The result concerns a fixed Band–Shapira–Smilansky (BSS) isospectral
+metric quantum-tree pair with Bolte–Kerner same-edge two-boson
+contact interactions. Certified strict inequalities for
+`s ∈ [1/2, 3]` are reported as
+`Q(s,0) > 0.0003174` and `∂_s Q(s,0) < -0.0003`.
+The resulting spectral distinction is **local, for sufficiently weak
+contact and sufficiently small nonzero edge-length perturbation**,
+not a global/all-couplings claim.
 
-AI systems substantially assisted with derivation drafts, implementation, interval certificates, recomputation and manuscript writing. Human authorship and final publication approval remain separate.
+These computational certificates and AI-assisted internal reviews
+are **not** human peer review or a Lean/Coq machine-checked proof.
 
-## Pending steps
+## Reproduction
 
-1. Verify legal rights in the 24 code and 19 data files.
-2. Once cleared, activate an accurate MIT license for eligible code and CC0-1.0 dedication for eligible certificate data, with unambiguous file coverage.
-3. Re-run and independently verify release manifests and reproduction instructions.
-4. Explicitly change repository visibility / archive in Zenodo, then record real URLs and DOIs.
-5. Separately approve the manuscript; no journal submission is implied by this repository.
+For the full procedure, trusted-code assumptions, prerequisites and
+CPU-intensive rerun steps, see [docs/README-SOFTWARE.md](docs/README-SOFTWARE.md)
+and [docs/README-CERTIFICATES.md](docs/README-CERTIFICATES.md).
+The certificates and scripts are already collocated in this repository;
+there is no need to merge two separately downloaded ZIP archives.
 
-Repository initialized on 2026-12-06 for private staging.
+For example, from the repository root after installing the environment
+described in the docs:
+
+```bash
+cd engines/direct02
+python -O EXT13_PRECONDITIONS.py
+START_CELL=0 END_CELL=5 python -O verify_taylor_cover.py
+START_CELL=5 END_CELL=10 python -O verify_taylor_cover.py
+START_CELL=10 END_CELL=15 python -O verify_taylor_cover.py
+START_CELL=15 END_CELL=20 python -O verify_taylor_cover.py
+START_CELL=20 END_CELL=26 python -O verify_taylor_cover.py
+python -O assemble_certificate.py
+cd ../direct03
+python -O verify_full_monotonicity.py
+cd ../second16
+bash run_all.sh
+```
+
+The assembler alone does **not** regenerate the interval proof.
+Run the full cell calculations. Long calculations may require substantial
+CPU time. The frozen RC2 source archive SHA-256 was
+`488a9b2e26835781f8ebd0c92985d3765e5ddacfe63952b03cfc692e3368a3ad`;
+the exact included source/data file hashes are in the manifests.
+
+## Researcher and disclosure
+
+**Zhaolong Sun**, Independent Researcher  
+ORCID: https://orcid.org/0009-0009-3996-1953  
+Correspondence: muirsunzl@gmail.com
+
+AI systems produced much of the implementation and certificate machinery
+and substantially assisted derivations, cross-checks and manuscript drafting.
+The research direction, factual provenance assertion, licensing decisions
+and final human authorship responsibility are those of Zhaolong Sun.
+
+No journal submission or publication of the manuscript is implied by
+this software/data repository.

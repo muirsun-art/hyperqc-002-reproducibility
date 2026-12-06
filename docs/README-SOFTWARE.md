@@ -1,22 +1,34 @@
-# HyperQC-002: proof source code — PUBLICATION STAGING COPY ONLY
+# HyperQC-002 — Source programs and reproduction guide
 
-STATUS: PRIVATE. The research founder has authorized future public disclosure on 2026-12-06, but rights and public deposition are **not** complete. This candidate archive is **not yet an active MIT-licensed distribution**. No DOI exists.
+**License:** original source files under `engines/` are offered under the MIT
+License, as specified by [../LICENSE](../LICENSE) and
+[../LICENSES.md](../LICENSES.md). This is a **private GitHub repository** until
+its owner switches visibility to public; there is currently no Zenodo DOI.
 
-Planned release: eligible original source code under MIT, after rightsholder and third-party rights checks. Corresponding author: Zhaolong Sun, Independent Researcher, ORCID https://orcid.org/0009-0009-3996-1953 . The author and AI systems contributed at different stages; AI systems developed much of the implementation and proof-verification machinery. No claim of human line-by-line proof review, Lean formalization, or external peer review is made.
+**Origin:** 24 original code files generated with substantial AI assistance
+for independent HyperQC-002 research on 2026-12-05 and 2026-12-06.
+Provenance affirmed by Zhaolong Sun; there has been no independent rights audit.
+No third-party software dependencies are bundled.
 
-## Scientific scope
+The claimed result applies to a fixed BSS Kirchhoff quantum-tree pair with
+Bolte–Kerner same-edge two-boson contact interactions. The numerical interval
+certificates support `Q(s,0)>0.0003174` and
+`dQ/ds(s,0)<-0.0003` over `s ∈ [1/2,3]`; the full-spectra
+corollary is local and perturbative, not global.
 
-A fixed Band–Shapira–Smilansky Kirchhoff quantum-tree pair and Bolte–Kerner same-edge two-boson contact. The published-candidate theorem certifies `Q(s,0)>0.0003174` and `dQ/ds(s,0)<-0.0003` on `s ∈ [1/2,3]`. The weak-contact full-spectra corollary holds only on an existential near-diagonal strip, not globally.
+## Environment
 
-## Compatibility / prerequisites
+CPython 3.12+. The core proof uses exact Python rational/Fraction
+arithmetic; optional auxiliary/diagnostic programs may need `mpmath`,
+`sympy`, `numpy` and `scipy`, which are not bundled.
+These calculations are CPU-intensive. The second interval engine
+does not have independent arithmetic subroutines in every component.
 
-This source-only archive comprises the exact **24 code files** from RC2 frozen evidence. The **19 data files** are in the separate proof-data archive. Merge both ZIP payloads into the same directory before running. Core proof arithmetic uses Python fractions/Fraction. For some supplementary/diagnostic paths, third-party Python packages `mpmath`, `sympy`, `numpy`, `scipy` may be required; those packages are not bundled. The second interval engine is not mathematically independent in every arithmetic subroutine. Use CPython 3.12+ as in RC2.
+## Rerun instructions
 
-## Re-run core proof (CPU-intensive; execute in a copied working directory)
+From the cloned repository root, on a POSIX shell:
 
-On a POSIX shell, from merged root:
-
-```sh
+```bash
 cd engines/direct02
 python -O EXT13_PRECONDITIONS.py
 START_CELL=0 END_CELL=5 python -O verify_taylor_cover.py
@@ -31,8 +43,16 @@ cd ../second16
 bash run_all.sh
 ```
 
-**Important:** The interval certificate assembler only assembles precomputed data; it does not by itself regenerate the full continuous-interval proof. Execute the full engine cell calculations. The use of Python `-O` corresponds to the frozen replay conditions; RC2 repaired explicit failure checks where needed, but an independent code audit remains valuable. Do not rely on code and sample table alone as a formal proof-assistant certificate.
+The assembler reads certificates and does **not** by itself verify the
+continuous-interval cover. Perform actual cell computations. Python
+`-O` matches the frozen replay; explicit failure checks were repaired
+in RC2, but independent code audit remains warranted.
 
-## Publication / citation
+All 24 source and 19 certificate files are present in the same repository,
+so no ZIP extraction/merging step is required.
 
-The frozen private RC2 original source ZIP has SHA-256 `488a9b2e26835781f8ebd0c92985d3765e5ddacfe63952b03cfc692e3368a3ad`. The 24 included source files have the same byte-level SHA-256 as the rights matrix. The manuscript itself has not been submitted. The correct public repo URL, Zenodo record, and DOI must be filled in only after they actually exist.
+The original frozen RC2 ZIP SHA-256:
+`488a9b2e26835781f8ebd0c92985d3765e5ddacfe63952b03cfc692e3368a3ad`.
+The full original file SHA-256 manifest is in `docs/`.
+This material is **not** external peer review or a formally machine-checked proof.
+The associated manuscript has **not** been submitted to a journal.
