@@ -7,6 +7,9 @@
 | Executable and source code | [MIT License](LICENSE) | All original `.py` and `.sh` in `engines/` (24 files) |
 | Interval certificates | [CC0 1.0 Universal](LICENSE-DATA-CC0.md) | All original `.csv` and `.json` in `engines/` (19 files) |
 | Repository-authored README, methods, source/data manifest instructions | MIT | `README.md`, this notice, and `docs/` text/manifest documents |
+| Added auxiliary 104-count verifier | [MIT License](LICENSE) | `verification/inertia_104_fullgraph.py` (added after the original 43-file freeze) |
+| Added 104-count replay log | [CC0 1.0 Universal](LICENSE-DATA-CC0.md) | `verification/INERTIA_104_REPLAY.log` (auxiliary output, not among the original 19 certificates) |
+| Supplementary audit documentation | [MIT License](LICENSE) | `verification/README.md` |
 | External libraries | Each provider's license, not redistributed here | E.g. NumPy, SciPy, mpmath, SymPy |
 | Research manuscript, citations, journal articles | Not licensed by this repository | Not distributed here |
 
