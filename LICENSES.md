@@ -20,8 +20,7 @@ projects. This is an author-provided provenance statement, not an
 independent legal determination. Computer-assisted mathematical
 evidence is not a formal proof-assistant verification or peer review.
 
-**Important:** The repository currently remains **private** pending the
-owner's visibility change to public. The license/dedication notices
-are present in the private repository; no public distribution
-or Zenodo DOI is claimed. Github may display only one license label
+**Important:** **Public release:** the repository is publicly visible as of 2026-12-06,
+https://github.com/muirsun-art/hyperqc-002-reproducibility .
+No Zenodo DOI has been registered. GitHub may display only one license label
 for a mixed-license repository: follow this file's per-path coverage.

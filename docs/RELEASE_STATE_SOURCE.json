@@ -27,8 +27,8 @@
   "certificate_cc0_notice": "LICENSE-DATA-CC0.md",
   "license_scope": "LICENSES.md",
   "repo": "https://github.com/muirsun-art/hyperqc-002-reproducibility",
-  "github_visibility": "private_at_metadata_write",
-  "public_release_performed": false,
+  "github_visibility": "public_verified_2026-12-06",
+  "public_release_performed": true,
   "zenodo_doi_created": false,
   "rc2_sha256": "488a9b2e26835781f8ebd0c92985d3765e5ddacfe63952b03cfc692e3368a3ad",
   "verification": {
@@ -38,8 +38,8 @@
     "obvious_secret_regex_hits": 0
   },
   "remaining_actions": [
-    "Owner must change GitHub repository visibility to public; this connector lacks repository-settings mutation",
-    "After visibility change verify repository publicly accessible and revise this status",
-    "Optional Zenodo deposit and new DOI; don't imply DOI until obtained"
-  ]
+    "Create optional persistent Zenodo deposit and use actual assigned DOI only after verification",
+    "Continue novelty and author-critical-review checks before any separate manuscript submission"
+  ],
+  "public_release_url": "https://github.com/muirsun-art/hyperqc-002-reproducibility"
 }

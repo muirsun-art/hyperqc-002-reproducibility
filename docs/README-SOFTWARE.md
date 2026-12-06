@@ -2,12 +2,13 @@
 
 **License:** original source files under `engines/` are offered under the MIT
 License, as specified by [../LICENSE](../LICENSE) and
-[../LICENSES.md](../LICENSES.md). This is a **private GitHub repository** until
-its owner switches visibility to public; there is currently no Zenodo DOI.
+[../LICENSES.md](../LICENSES.md). This is a **public GitHub repository** as of 2026-12-06:
+https://github.com/muirsun-art/hyperqc-002-reproducibility .
+There is currently no Zenodo DOI.
 
 **Origin:** 24 original code files generated with substantial AI assistance
 for independent HyperQC-002 research on 2026-12-05 and 2026-12-06.
-Provenance affirmed by Zhaolong Sun; there has been no independent rights audit.
+Provenance affirmed by Zhaolong Sun; there has been no independent legal rights audit.
 No third-party software dependencies are bundled.
 
 The claimed result applies to a fixed BSS Kirchhoff quantum-tree pair with

@@ -1,6 +1,6 @@
 # HyperQC-002 — Reproducibility materials
 
-**Status: license notices prepared in private GitHub repository; public visibility not yet enabled.**
+**Status: public reproducibility repository; MIT code and CC0-1.0 data, no archival DOI yet.**
 
 This repository contains 24 original proof/reproduction source files and 19
 machine-readable interval-arithmetic certificate files supporting a
@@ -35,8 +35,9 @@ attestation does not substitute for an independent license audit.
   the property of their licensors and are **not bundled**.
 - Exact file and legal coverage: [LICENSES.md](LICENSES.md).
 
-The repository is still private. No public release or Zenodo DOI is
-claimed until visibility is changed and verified.
+**Public release verified on 2026-12-06:** [GitHub repository](https://github.com/muirsun-art/hyperqc-002-reproducibility).
+No Zenodo deposit or archival DOI has been registered. GitHub commit history
+records the release files, but GitHub is not a substitute for a persistent DOI archive.
 
 ## Precise scientific scope
 
